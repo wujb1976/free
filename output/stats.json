@@ -1,0 +1,54 @@
+{
+  "fetched_at": "2026-12-08T05:10:15+00:00",
+  "source_url": "https://sources.wujb1976.workers.dev/txt/all.txt",
+  "group_count": 11,
+  "channel_count": 792,
+  "duplicate_url_count": 0,
+  "invalid_line_count": 11,
+  "groups": [
+    {
+      "name": "Movies",
+      "count": 85
+    },
+    {
+      "name": "Entertainment",
+      "count": 89
+    },
+    {
+      "name": "Other",
+      "count": 66
+    },
+    {
+      "name": "Sports",
+      "count": 83
+    },
+    {
+      "name": "News",
+      "count": 168
+    },
+    {
+      "name": "Generic",
+      "count": 223
+    },
+    {
+      "name": "Knowledge",
+      "count": 31
+    },
+    {
+      "name": "Kids",
+      "count": 40
+    },
+    {
+      "name": "Music",
+      "count": 6
+    },
+    {
+      "name": "Undefined",
+      "count": 0
+    },
+    {
+      "name": "Test",
+      "count": 1
+    }
+  ]
+}
